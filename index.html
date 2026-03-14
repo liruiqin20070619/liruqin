@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小米全系展示 - Xiaomi Flagship Series</title>
+  <link rel="stylesheet" href="xiaomi.css">
+</head>
+<body>
+  <!-- 全屏导航 -->
+  <nav class="global-nav">
+    <div class="nav-wrapper">
+      <a href="#" class="brand-logo">
+        <img src="ca151131dc0f0ee6187efec517a032f329d8a37c2c857-RxgB0O_fw658.webp" alt="Xiaomi Logo" class="mi-logo-img">
+        <span class="brand-text">XIAOMI</span>
+      </a>
+      <div class="nav-links">
+        <a href="#home" class="nav-item active">首页</a>
+        <a href="#series" class="nav-item">系列</a>
+        <a href="#compare" class="nav-item">对比</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero 主视觉区 -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <h1 class="hero-title fade-in" id="heroTitle">小米 17 系列</h1>
+      <p class="hero-subtitle fade-in" id="heroSubtitle">小尺寸旗舰 背屏创新</p>
+      <div class="hero-cta fade-in">
+        <button class="btn-primary" onclick="scrollToSeries()">探索系列</button>
+        <button class="btn-secondary" onclick="showVideo()">观看视频</button>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>向下滚动</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- 系列选择区 -->
+  <section id="series" class="series-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">选择你的旗舰</h2>
+        <p class="section-subtitle">Discover Your Perfect Match</p>
+      </div>
+
+      <!-- 系列切换卡片 -->
+      <div class="series-cards">
+        <div class="series-card active" data-series="xiaomi17series">
+          <div class="card-badge">最新</div>
+          <h3 class="card-title">小米 17 系列</h3>
+          <p class="card-desc">第五代骁龙 8 至尊版</p>
+        </div>
+        <div class="series-card" data-series="xiaomi15series">
+          <h3 class="card-title">小米 15 系列</h3>
+          <p class="card-desc">骁龙 8 至尊版</p>
+        </div>
+        <div class="series-card" data-series="xiaomi14series">
+          <h3 class="card-title">小米 14 系列</h3>
+          <p class="card-desc">第三代骁龙 8</p>
+        </div>
+      </div>
+
+      <!-- 产品选择器 -->
+      <div class="product-selector">
+        <div class="product-tabs" id="productTabs">
+          <!-- JS渲染 -->
+        </div>
+      </div>
+
+      <!-- 产品展示区 -->
+      <div class="product-showcase">
+        <div class="product-left">
+          <div class="product-image-container">
+            <img id="heroImage" class="product-image" src="" alt="">
+            <div class="image-overlay"></div>
+          </div>
+        </div>
+        
+        <div class="product-right">
+          <div class="product-details">
+            <h2 id="productName" class="product-name"></h2>
+            <p id="productSlogan" class="product-slogan"></p>
+            <div id="productPrice" class="product-price"></div>
+            
+            <div class="quick-specs">
+              <div class="spec-item">
+                <div class="spec-icon">📱</div>
+                <div class="spec-info">
+                  <div class="spec-label">屏幕</div>
+                  <div class="spec-value" id="screenSpec"></div>
+                </div>
+              </div>
+              <div class="spec-item">
+                <div class="spec-icon">📷</div>
+                <div class="spec-info">
+                  <div class="spec-label">相机</div>
+                  <div class="spec-value" id="cameraSpec"></div>
+                </div>
+              </div>
+              <div class="spec-item">
+                <div class="spec-icon">🔋</div>
+                <div class="spec-info">
+                  <div class="spec-label">电池</div>
+                  <div class="spec-value" id="batterySpec"></div>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn-view-specs" onclick="scrollToSpecs()">查看详细参数</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 详细参数区 -->
+  <section id="specs" class="detailed-specs">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">技术规格</h2>
+        <p class="section-subtitle">Technical Specifications</p>
+      </div>
+
+      <div class="specs-grid" id="specsGrid">
+        <!-- JS渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部 -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>© 2025 小米全系展示 | Designed with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="xiaomi.js"></script>
+</body>
+</html>
